@@ -440,6 +440,10 @@ button {
   z-index: 1;
 }
 
+#routeMap .leaflet-tile-pane {
+  filter: saturate(0.88) sepia(0.06);
+}
+
 .map-view-controls {
   position: absolute;
   top: 12px;

@@ -181,11 +181,27 @@
       tap: true,
     });
 
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      subdomains: "abcd",
-      maxZoom: 19,
-    }).addTo(map);
+    const primaryTiles = L.tileLayer(
+      "https://wmts.nlsc.gov.tw/wmts/EMAP/default/GoogleMapsCompatible/{z}/{y}/{x}",
+      {
+        attribution: "&copy; 內政部國土測繪中心 NLSC",
+        maxZoom: 18,
+      }
+    ).addTo(map);
+
+    let fallbackLoaded = false;
+    let tileErrors = 0;
+    primaryTiles.on("tileerror", () => {
+      tileErrors += 1;
+      if (!fallbackLoaded && tileErrors >= 3) {
+        fallbackLoaded = true;
+        map.removeLayer(primaryTiles);
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          attribution: "&copy; OpenStreetMap contributors",
+          maxZoom: 19,
+        }).addTo(map);
+      }
+    });
 
     routeLayerGroup = L.layerGroup().addTo(map);
     renderMapRoute();
