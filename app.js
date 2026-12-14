@@ -48,9 +48,9 @@
     },
     {
       num: 5,
-      time: "17:50–18:45",
+      time: "17:50–18:35",
       name: "統一時代百貨 2F 夢廣場",
-      note: "奇幻布拉格主樹・18:00 整點燈光秀",
+      note: "奇幻布拉格主樹・18:00 整點燈光秀（18:35 搭藍線赴約）",
       lat: 25.0405,
       lng: 121.5648,
       mapsQuery: "Uni-President Department Store Taipei",
@@ -60,9 +60,9 @@
 
   const HUZHOU_STOP = {
     num: 7,
-    time: "約 22:55–23:00",
+    time: "約 22:30–23:00",
     name: "捷運葫洲站（文湖線）",
-    note: "完美收尾，準時抵達",
+    note: "完美收尾，從容抵達",
     lat: 25.0728,
     lng: 121.6074,
     mapsQuery: "MRT Huzhou Station, Taipei",
@@ -72,20 +72,20 @@
   const BAR_PLANS = {
     dtown: {
       id: "dtown",
-      shortName: "D Town",
+      shortName: "D Town 19:00",
       fullName: "D Town by A Train",
-      badge: "首選方案",
-      time: "19:30–22:30",
+      badge: "✓ 已訂位 19:00",
+      time: "19:00–22:00（已訂位・2 位）",
       lat: 25.0419,
       lng: 121.5453,
       mapsQuery: "D Town by A Train, Taipei",
-      note: "忠孝復興站 4 號出口 1 分鐘・雙人沙發座",
-      departTime: "22:30",
+      note: "已訂位 19:00（2 位，保留至 19:10）・忠孝復興 4 號出口 1 分鐘",
+      departTime: "22:00–22:30",
       mrtDuration: "約 23 分鐘",
-      arriveTime: "22:55–23:00",
+      arriveTime: "22:30–23:00",
       returnTitle: "忠孝復興站 → 文湖線直達 11 站",
       returnDetail:
-        "D Town 就在忠孝復興站 4 號出口旁，下樓免轉車直接搭文湖線往南港展覽館方向，22:30 離場即可從容在 23:00 前抵達葫洲站。",
+        "19:00 入座限時 3 小時剛好微醺到 22:00！喝完下樓免轉車直接搭文湖線，22:00 離場約 22:28 到葫洲（還有半小時充裕餘裕散步或續聊，最晚 22:30 出發仍可 23:00 準時抵達）。",
       fullMapUrl:
         "https://www.google.com/maps/dir/?api=1&origin=Taipei+101&waypoints=BELLAVITA+Taipei%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A8%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A11%7CUni-President+Department+Store+Taipei%7CD+Town+by+A+Train%2C+Taipei&destination=MRT+Huzhou+Station%2C+Taipei&travelmode=walking",
       toBarTransitUrl:
