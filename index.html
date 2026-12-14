@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>12/18（五）信義耶誕漫步 × 微醺之夜｜約會行程指南</title>
+  <meta name="description" content="從台北 101 午後聖誕城堡、寶麗廣塲魔法工坊、香堤 20 米飄雪聖誕樹到奇幻布拉格點燈，夜晚走進 D Town by A Train 微醺小酌，23:00 從容抵達葫洲站。" />
+
+  <!-- Open Graph / LINE Rich Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:site_name" content="12/18 信義耶誕約會指南" />
+  <meta property="og:title" content="12/18（五）信義耶誕漫步 × 微醺之夜" />
+  <meta property="og:description" content="101 午後散策 → 寶麗廣塲 → A11 飄雪大秀 → 統一時代點燈 → D Town 微醺小酌｜附完整聯合 Google 地圖與訂位連結" />
+  <meta property="og:url" content="https://niuricky-git.github.io/xinyi-xmas-date/" />
+  <meta property="og:image" content="https://niuricky-git.github.io/xinyi-xmas-date/images/hero_xinyi_xmas.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#171310" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23171310'/%3E%3Cpath d='M32 10l5.2 14.5L52 29l-14.8 4.5L32 48l-5.2-14.5L12 29l14.8-4.5z' fill='%23d9b97e'/%3E%3C/svg%3E" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet Interactive Map -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== HERO EDITORIAL COVER ==================== -->
+  <header class="hero">
+    <div class="hero__media">
+      <img
+        class="hero__img"
+        src="images/hero_xinyi_xmas.jpg"
+        alt="台北信義區冬夜暮色與 101 耶誕燈海空橋"
+        width="1280"
+        height="720"
+        fetchpriority="high"
+      />
+      <div class="hero__scrim"></div>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow">2026 · 12 · 18 · FRIDAY · TAIPEI</div>
+      <h1 class="hero__title">信義耶誕漫步 × 微醺之夜</h1>
+      <p class="hero__subtitle">
+        趁著十二月最浪漫的燈海季，從午後 101 的暖冬童話開始，不走回頭路收集四座必看聖誕樹，在飄雪與整點點燈後轉進復古沙發酒吧，微醺聊到晚上十點半，從容搭上文湖線回家。
+      </p>
+
+      <div class="hero__route-strip" aria-label="行程路線摘要">
+        <span>台北 101</span>
+        <span class="hero__route-arrow">→</span>
+        <span>寶麗廣塲</span>
+        <span class="hero__route-arrow">→</span>
+        <span>A8／A11 飄雪</span>
+        <span class="hero__route-arrow">→</span>
+        <span>統一時代點燈</span>
+        <span class="hero__route-arrow">→</span>
+        <strong id="heroBarName" style="color: var(--gold-light); font-weight: 600;">D Town</strong>
+        <span class="hero__route-arrow">→</span>
+        <span>葫洲站 23:00</span>
+      </div>
+
+      <div class="hero__actions">
+        <a
+          id="heroFullMapBtn"
+          class="btn btn--gold"
+          data-full-map-link
+          href="https://www.google.com/maps/dir/?api=1&origin=Taipei+101&waypoints=BELLAVITA+Taipei%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A8%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A11%7CUni-President+Department+Store+Taipei%7CD+Town+by+A+Train%2C+Taipei&destination=MRT+Huzhou+Station%2C+Taipei&travelmode=walking"
+          target="_blank"
+          rel="noopener"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+          開啟全日聯合地圖
+        </a>
+        <a class="btn btn--ghost-light" href="#evening-bars">
+          查看夜晚微醺選店
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== QUICK SUMMARY BAND ==================== -->
+  <section class="summary-band" aria-label="重點時間摘要">
+    <div class="container">
+      <div class="summary-grid">
+        <div class="summary-item">
+          <span class="summary-item__label">約會日期</span>
+          <span class="summary-item__value">12/18（五）</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-item__label">必看卡點</span>
+          <span class="summary-item__value">17:30 雪・18:00 燈</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-item__label">預計抵達</span>
+          <span class="summary-item__value">23:00 葫洲站</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE UNIFIED MAP ==================== -->
+  <section class="section section--tight" id="unified-map">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-head__num">Route Overview</span>
+        <h2 class="section-head__title">全日互動地圖 × 方案即時切換</h2>
+        <p class="section-head__desc">
+          點選上方酒吧方案即可即時切換整天路線、Google Maps 聯合導航與回程捷運時間。
+        </p>
+      </div>
+
+      <div class="map-shell">
+        <div class="plan-switcher" role="tablist" aria-label="今晚酒吧方案切換">
+          <button type="button" class="plan-tab is-active" role="tab" aria-selected="true" data-plan="dtown">
+            <span class="plan-tab__badge">★ 首選</span>
+            <span class="plan-tab__name">D Town</span>
+          </button>
+          <button type="button" class="plan-tab" role="tab" aria-selected="false" data-plan="fgallery">
+            <span class="plan-tab__badge">備案 1</span>
+            <span class="plan-tab__name">F Gallery</span>
+          </button>
+          <button type="button" class="plan-tab" role="tab" aria-selected="false" data-plan="usquare">
+            <span class="plan-tab__badge">備案 2</span>
+            <span class="plan-tab__name">U Square</span>
+          </button>
+        </div>
+
+        <div class="map-canvas-wrap">
+          <div id="routeMap" aria-label="台北一日約會互動路線地圖"></div>
+          <div class="map-view-controls">
+            <button type="button" class="map-chip is-active" data-view="all">全天 7 站</button>
+            <button type="button" class="map-chip" data-view="xinyi">放大信義區</button>
+          </div>
+        </div>
+
+        <div class="map-footer">
+          <div class="map-legend">
+            <span class="legend-item"><span class="legend-line legend-line--walk"></span>1–5 信義聖誕步行（不走回頭路）</span>
+            <span class="legend-item"><span class="legend-line legend-line--transit"></span>5→6→7 晚間捷運直達動線</span>
+          </div>
+
+          <div class="map-cta-row">
+            <a
+              class="btn btn--burgundy"
+              data-full-map-link
+              href="https://www.google.com/maps/dir/?api=1&origin=Taipei+101&waypoints=BELLAVITA+Taipei%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A8%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A11%7CUni-President+Department+Store+Taipei%7CD+Town+by+A+Train%2C+Taipei&destination=MRT+Huzhou+Station%2C+Taipei&travelmode=walking"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3z"/><path d="M9 3v15"/><path d="M15 6v15"/></svg>
+              <span id="mapFullBtnLabel">開啟整天聯合 Google 地圖（D Town 版）</span>
+            </a>
+
+            <div class="map-cta-secondary">
+              <a
+                class="btn btn--outline btn--sm"
+                href="https://www.google.com/maps/dir/?api=1&origin=Taipei+101&waypoints=BELLAVITA+Taipei%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A8%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A11&destination=Uni-President+Department+Store+Taipei&travelmode=walking"
+                target="_blank"
+                rel="noopener"
+              >
+                信義步行 5 站
+              </a>
+              <a
+                id="toBarTransitLink"
+                class="btn btn--outline btn--sm"
+                href="https://www.google.com/maps/dir/?api=1&origin=Uni-President+Department+Store+Taipei&destination=D+Town+by+A+Train%2C+Taipei&travelmode=transit"
+                target="_blank"
+                rel="noopener"
+              >
+                晚間去酒吧捷運
+              </a>
+            </div>
+          </div>
+
+          <p class="map-note">
+            小提醒：點選地圖上的編號圓點可看各站簡介；從 LINE 點開全日連結時，建議選擇以 Google Maps App 開啟以瀏覽全部 7 站。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER I: XINYI CHRISTMAS WALK ==================== -->
+  <main>
+    <section class="section" id="xinyi-walk">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__num">Chapter I · Afternoon to Dusk</span>
+          <h2 class="section-head__title">午後到黃昏：信義耶誕樹收集路線</h2>
+          <p class="section-head__desc">
+            先走室內避開午後陽光、中場喝杯咖啡等 17:08 天色轉藍，再一次收集最美的飄雪與整點燈光秀。
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Stop 01 -->
+          <article class="stop-card">
+            <div class="stop-card__media">
+              <img
+                class="stop-card__img"
+                src="images/stop_101_castle.jpg"
+                alt="台北 101 都會廣場魔法動物城堡與金色聖誕樹"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <span class="stop-card__step">STOP 01</span>
+            </div>
+            <div class="stop-card__body">
+              <div class="stop-card__time">12:00 – 14:40</div>
+              <h3 class="stop-card__title">台北 101 午餐 × 耶誕奇幻漫遊</h3>
+              <p class="stop-card__desc">
+                悠閒吃完午餐後，直接下到 4F 都會廣場逛進童話般的「魔法動物城堡」，接著順路到 1F 戶外拍超可愛的史努比燈海，完全不用趕行程。
+              </p>
+              <ul class="stop-card__highlights">
+                <li><strong>12/18 當天驚喜：</strong>101 隻動物精靈全員現身 4F 都會廣場</li>
+                <li>8 公尺機械聖誕樹 × 7 公尺木造奇幻城堡船</li>
+                <li>1F 信義路／松智路側：PEANUTS 史努比《夢想樂章》戶外燈飾</li>
+              </ul>
+              <div class="stop-card__footer">
+                <span class="stop-card__meta">室內＋1F 戶外｜步行至下一站約 7 分鐘</span>
+                <a
+                  class="btn btn--outline btn--sm"
+                  href="https://www.google.com/maps/search/?api=1&query=Taipei+101"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Google Maps
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stop 02 -->
+          <article class="stop-card">
+            <div class="stop-card__media">
+              <img
+                class="stop-card__img"
+                src="images/stop_bellavita_atelier.jpg"
+                alt="BELLAVITA 寶麗廣塲耶誕魔法工坊巨型紅色聖誕老人外套"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <span class="stop-card__step">STOP 02</span>
+            </div>
+            <div class="stop-card__body">
+              <div class="stop-card__time">14:50 – 15:40</div>
+              <h3 class="stop-card__title">BELLAVITA 寶麗廣塲｜耶誕魔法工坊</h3>
+              <p class="stop-card__desc">
+                每年信義區最像走進歐洲電影場景的中庭！今年化身為溫暖的聖誕老人裁縫工坊，挑高玻璃穹頂灑下自然光，下午拍起來光線最柔和浪漫。
+              </p>
+              <ul class="stop-card__highlights">
+                <li>三層樓高巨型絲絨聖誕老人紅外套主景</li>
+                <li>古董裁縫機、布匹線軸與超療癒小熊裁縫師群</li>
+                <li>就在松仁路旁，逛完直接接新光三越商圈完全不繞路</li>
+              </ul>
+              <div class="stop-card__footer">
+                <span class="stop-card__meta">信義區松仁路 28 號 1F 中庭</span>
+                <a
+                  class="btn btn--outline btn--sm"
+                  href="https://www.google.com/maps/search/?api=1&query=BELLAVITA+Taipei"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Google Maps
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Interlude -->
+          <div class="interlude">
+            <div class="interlude__time">15:40 – 16:30</div>
+            <div class="interlude__text">
+              <strong>中場咖啡小憩｜靜待暮色降臨</strong><br />
+              十二月中旬台北日落約在 17:08，這段時間正好在百貨內找間咖啡廳坐著聊聊天、歇歇腳，讓戶外聖誕樹留到天暗點燈後最美的一刻。
+            </div>
+          </div>
+
+          <!-- Stop 03 & 04 -->
+          <article class="stop-card">
+            <div class="stop-card__media">
+              <img
+                class="stop-card__img"
+                src="images/stop_a11_snowfall_tree.jpg"
+                alt="新光三越 A11 20 公尺香檳金聖誕樹與飄雪大秀"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <span class="stop-card__step">STOP 03–04</span>
+            </div>
+            <div class="stop-card__body">
+              <div class="stop-card__time">16:30 – 17:40</div>
+              <h3 class="stop-card__title">新光三越 A8 雪屋 × A11 飄雪聖誕樹</h3>
+              <p class="stop-card__desc">
+                走出室內剛好迎接華燈初上！先在 A8 逛夢幻的 CHANEL 雪境小屋，再漫步香堤大道抵達 A11 北大門，站在 20 公尺香檳金聖誕樹下看漫天雪花落下。
+              </p>
+              <ul class="stop-card__highlights">
+                <li><strong>A8 亮點：</strong>CHANEL「雪境假期」法式冬日雪屋</li>
+                <li><strong>A11 必卡時段：</strong>17:00 或 17:30 整點／半點<strong>飄雪大秀</strong>（每 15 分鐘有聲光秀）</li>
+                <li><strong>加分散步：</strong>走上 2F 空橋「星星之海」燈廊，居高臨下拍滿屏燈海</li>
+              </ul>
+              <div class="stop-card__footer">
+                <span class="stop-card__meta">香堤廣場貫穿 A8 → A11 → 2F 空橋</span>
+                <a
+                  class="btn btn--outline btn--sm"
+                  href="https://www.google.com/maps/search/?api=1&query=Shin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A11"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Google Maps
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stop 05 -->
+          <article class="stop-card">
+            <div class="stop-card__media">
+              <img
+                class="stop-card__img"
+                src="images/stop_prague_plaza.jpg"
+                alt="統一時代百貨 2F 夢廣場奇幻布拉格水晶聖誕樹與旋轉咖啡杯"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <span class="stop-card__step">STOP 05</span>
+            </div>
+            <div class="stop-card__body">
+              <div class="stop-card__time">17:50 – 18:45</div>
+              <h3 class="stop-card__title">統一時代 2F 夢廣場｜奇幻布拉格點燈</h3>
+              <p class="stop-card__desc">
+                沿著 2F 空橋一路走到統一時代夢廣場，壓軸收尾今年「愛‧Sharing」《奇幻布拉格》主題！看完 18:00 整點燈光秀，下樓就是捷運市政府站，銜接晚上微醺超流暢。
+              </p>
+              <ul class="stop-card__highlights">
+                <li><strong>18:00 整點燈光秀：</strong>14 公尺水晶主樹「Purple Wish」璀璨綻放</li>
+                <li>「慕夏花與四季沙龍」旋轉咖啡椅（平日 16:00–21:30 免費搭乘）</li>
+                <li>下樓直通捷運市政府站（板南線），3 站免轉車直達東區</li>
+              </ul>
+              <div class="stop-card__footer">
+                <span class="stop-card__meta">忠孝東路五段 8 號 2F 夢廣場</span>
+                <a
+                  class="btn btn--outline btn--sm"
+                  href="https://www.google.com/maps/search/?api=1&query=Uni-President+Department+Store+Taipei"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Google Maps
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER II: CANDLELIT BAR NIGHT ==================== -->
+    <section class="night-chapter" id="evening-bars">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__num">Chapter II · Nightfall Cocktails</span>
+          <h2 class="section-head__title">夜色微醺：A Train 字母列車之夜</h2>
+          <p class="section-head__desc">
+            逛完冷冷的耶誕燈海，鑽進藏在公寓裡、昏黃暖燈與沙發包圍的台北經典字母系列餐酒館。點兩杯特色茶酒配一份酥脆小點，沒有正式用餐的拘束，只有輕鬆微醺的聊天節奏。
+          </p>
+        </div>
+
+        <!-- Primary Bar: D Town -->
+        <article class="bar-card bar-card--primary is-selected" data-plan="dtown">
+          <div class="bar-card__media">
+            <img
+              class="bar-card__img"
+              src="images/bar_dtown_lounge.jpg"
+              alt="D Town by A Train 復古英倫皮革沙發與微醺調酒"
+              width="1000"
+              height="750"
+              loading="lazy"
+            />
+            <span class="bar-card__label bar-card__label--primary">★ 今晚首選</span>
+            <span class="bar-card__selected-tag">目前地圖路線</span>
+          </div>
+          <div class="bar-card__body">
+            <div class="bar-card__sub">19:30 – 22:30｜忠孝復興 4 號出口 1 分鐘</div>
+            <h3 class="bar-card__title">D Town by A Train</h3>
+            <p class="bar-card__desc">
+              藏身忠孝 SOGO 旁巷弄 2 樓的復古英倫工業風空間，推門就是迷人的暖黃燈影與爵士選樂。去程從市政府搭藍線 3 站直達門口、喝完同一站搭文湖線直達葫洲，是整晚交通最無腦舒心的滿分首選。
+            </p>
+            <div class="bar-specs">
+              <div>
+                <span class="bar-spec__k">特色亮點</span>
+                <span class="bar-spec__v">24 款特調・茶嗨波・雙人皮沙發</span>
+              </div>
+              <div>
+                <span class="bar-spec__k">消費＆限時</span>
+                <span class="bar-spec__v">低消 600 元＋10%・限時 180 分鐘</span>
+              </div>
+              <div>
+                <span class="bar-spec__k">詳細地址</span>
+                <span class="bar-spec__v">大安區忠孝東路四段 49 巷 2 號 2F</span>
+              </div>
+              <div>
+                <span class="bar-spec__k">訂位建議</span>
+                <span class="bar-spec__v">訂 19:30 並備註「雙人沙發座」</span>
+              </div>
+            </div>
+            <div class="bar-card__actions">
+              <a
+                class="btn btn--gold btn--sm"
+                href="https://inline.app/booking/-NBFXYkdEjNVSH3a2oug:inline-live-1/-NN_nxGgCfzSvaC2Mkj2?language=zh-tw"
+                target="_blank"
+                rel="noopener"
+              >
+                inline 線上訂位
+              </a>
+              <a
+                class="btn btn--night-outline btn--sm"
+                href="https://www.google.com/maps/search/?api=1&query=D+Town+by+A+Train%2C+Taipei"
+                target="_blank"
+                rel="noopener"
+              >
+                Google Maps
+              </a>
+              <a class="btn btn--night-outline btn--sm" href="tel:0227212772">
+                02-2721-2772
+              </a>
+              <button type="button" class="btn btn--night-outline btn--sm" data-select-plan="dtown">
+                目前套用中
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Backup Bars Heading -->
+        <div class="backup-heading">若首選客滿或想換個氛圍｜精選兩間同系列備案</div>
+
+        <div class="backup-grid">
+          <!-- Backup 1: F Gallery -->
+          <article class="bar-card" data-plan="fgallery">
+            <div class="bar-card__media">
+              <img
+                class="bar-card__img"
+                src="images/bar_fgallery_lounge.jpg"
+                alt="F Gallery by A Train 昏暗復古絨布沙發與琥珀檯燈微醺氛圍"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <span class="bar-card__label bar-card__label--backup">備案 1｜最暗沙發＋回程最快</span>
+              <span class="bar-card__selected-tag">目前地圖路線</span>
+            </div>
+            <div class="bar-card__body">
+              <div class="bar-card__sub">20:00 – 22:20｜南京復興 5 號出口 1 分鐘</div>
+              <h3 class="bar-card__title">F Gallery by A Train</h3>
+              <p class="bar-card__desc">
+                隱身老建築 2 樓的美式輕工業 Loft，燈光壓得極暗、每桌一盞琥珀小燈搭配大量復古沙發，氣氛最曖昧安靜，而且離葫洲站最近（文湖線直達僅 21 分鐘）。
+              </p>
+              <div class="bar-specs">
+                <div>
+                  <span class="bar-spec__k">消費＆限時</span>
+                  <span class="bar-spec__v">低消 600 元＋10%・限時 140 分</span>
+                </div>
+                <div>
+                  <span class="bar-spec__k">詳細地址</span>
+                  <span class="bar-spec__v">松山區南京東路三段 276 號 2F</span>
+                </div>
+              </div>
+              <div class="bar-card__actions">
+                <a
+                  class="btn btn--gold btn--sm"
+                  href="https://inline.app/booking/-NRbmCzx1vo_q87icayb:inline-live-3/-NRbm_G_UTo91R2QGRxx?language=zh-tw"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  inline 訂位
+                </a>
+                <a
+                  class="btn btn--night-outline btn--sm"
+                  href="https://www.google.com/maps/search/?api=1&query=F+Gallery+by+A+Train%2C+Taipei"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Google Maps
+                </a>
+                <button type="button" class="btn btn--night-outline btn--sm" data-select-plan="fgallery">
+                  切換為今晚路線
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Backup 2: U Square -->
+          <article class="bar-card" data-plan="usquare">
+            <div class="bar-card__media">
+              <img
+                class="bar-card__img"
+                src="images/bar_usquare_lounge.jpg"
+                alt="U Square by A Train 一樓倫敦地鐵風紅絲絨布幕與沙發卡座"
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+              <span class="bar-card__label bar-card__label--backup">備案 2｜離 101 ＆六張犁最近</span>
+              <span class="bar-card__selected-tag">目前地圖路線</span>
+            </div>
+            <div class="bar-card__body">
+              <div class="bar-card__sub">19:15 – 22:15｜光復南路 1F（近 101／六張犁）</div>
+              <h3 class="bar-card__title">U Square by A Train</h3>
+              <p class="bar-card__desc">
+                少數開在 1 樓的摩登倫敦地鐵廣場風分店，有紅絲絨布幕隔間與附插座的軟皮卡座。逛完信義區散步或搭小黃 5 分鐘就到，回程去六張犁站也很順。
+              </p>
+              <div class="bar-specs">
+                <div>
+                  <span class="bar-spec__k">消費＆限時</span>
+                  <span class="bar-spec__v">低消 600 元＋10%・限時 180 分</span>
+                </div>
+                <div>
+                  <span class="bar-spec__k">詳細地址</span>
+                  <span class="bar-spec__v">大安區光復南路 578 號 1F</span>
+                </div>
+              </div>
+              <div class="bar-card__actions">
+                <a
+                  class="btn btn--gold btn--sm"
+                  href="https://inline.app/booking/-NBFXYkdEjNVSH3a2oug:inline-live-1/-NQTYAmOddVCfQ2Tqrc2?language=zh-tw"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  inline 訂位
+                </a>
+                <a
+                  class="btn btn--night-outline btn--sm"
+                  href="https://www.google.com/maps/search/?api=1&query=U+Square+by+A+Train%2C+Taipei"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Google Maps
+                </a>
+                <button type="button" class="btn btn--night-outline btn--sm" data-select-plan="usquare">
+                  切換為今晚路線
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Chapter III: Return Trip -->
+        <div class="return-card" id="return-card">
+          <div class="return-card__eyebrow">Chapter III · Homeward · Wenhu Line</div>
+          <h3 class="return-card__title" id="returnTitle">忠孝復興站 → 文湖線直達 11 站</h3>
+          <p class="return-card__detail" id="returnDetail">
+            D Town 就在忠孝復興站 4 號出口旁，下樓免轉車直接搭文湖線往南港展覽館方向，22:30 離場即可從容在 23:00 前抵達葫洲站。
+          </p>
+          <div class="return-metrics">
+            <div class="return-metric">
+              <span class="return-metric__k">建議離場</span>
+              <span class="return-metric__v" id="returnDepart">22:30</span>
+            </div>
+            <div class="return-metric">
+              <span class="return-metric__k">文湖線車程</span>
+              <span class="return-metric__v" id="returnMrt">約 23 分鐘</span>
+            </div>
+            <div class="return-metric">
+              <span class="return-metric__k">抵達葫洲</span>
+              <span class="return-metric__v" id="returnArrive">22:55–23:00</span>
+            </div>
+          </div>
+          <div class="bar-card__actions">
+            <a
+              class="btn btn--gold btn--sm"
+              data-return-transit-link
+              href="https://www.google.com/maps/dir/?api=1&origin=D+Town+by+A+Train%2C+Taipei&destination=MRT+Huzhou+Station%2C+Taipei&travelmode=transit"
+              target="_blank"
+              rel="noopener"
+            >
+              開啟回程捷運導航（→ 葫洲站）
+            </a>
+            <a
+              class="btn btn--night-outline btn--sm"
+              href="https://www.google.com/maps/search/?api=1&query=MRT+Huzhou+Station%2C+Taipei"
+              target="_blank"
+              rel="noopener"
+            >
+              葫洲站位置
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>2026.12.18（五）信義耶誕漫步 × 微醺之夜｜理性飲酒・未滿十八歲請勿飲酒</p>
+      <p>頁面圖片為冬夜氛圍視覺示意・實際點燈與訂位席次請以現場與 inline 公告為準</p>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING MOBILE DOCK ==================== -->
+  <nav class="floating-dock" aria-label="快捷操作列">
+    <a
+      class="btn btn--gold"
+      data-full-map-link
+      href="https://www.google.com/maps/dir/?api=1&origin=Taipei+101&waypoints=BELLAVITA+Taipei%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A8%7CShin+Kong+Mitsukoshi+Taipei+Xinyi+Place+A11%7CUni-President+Department+Store+Taipei%7CD+Town+by+A+Train%2C+Taipei&destination=MRT+Huzhou+Station%2C+Taipei&travelmode=walking"
+      target="_blank"
+      rel="noopener"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+      開啟聯合地圖
+    </a>
+    <button type="button" id="sharePageBtn" class="btn btn--ghost-light">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+      分享到 LINE
+    </button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
